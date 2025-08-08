@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./index.css">
+    <title>Namaste React</title>
+</head>
+<body>
+    <div id="root"></div>
+
+
+        <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+        <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+        
+        <script src = "./app.js"> // the code inside this app.js will use react so it must be placed after react importing code above
+        </script>
+
+        <!-- the browser first loads the react DOM in our app
+        then the script runs - app.js that will use react
+        then it will start running app.js line by line
+        then it will render the parent inside the root -> root.render(parent)  -->
+
+
+
+        <!-- React itself is a library for building user interfaces, 
+        react-dom is the bridge that connects those React components 
+        to the actual HTML elements displayed on a webpage.  -->
+    
+</body>
+</html>
